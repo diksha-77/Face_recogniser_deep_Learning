@@ -22,6 +22,7 @@ It detects faces from images/webcam and predicts the identity of the person.
 * TensorFlow / Keras
 * NumPy
 * Matplotlib
+* Deep Learning
 
 ---
 
